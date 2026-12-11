@@ -5,6 +5,9 @@
 A lightweight OPNsense integration that collects WhoisDS Newly Registered Domains (NRD) daily archives, maintains a configurable rolling feed, and exposes it to Unbound DNSBL through a loopback-only HTTP endpoint.
 
 > **Project status:** Community-maintained source installer for OPNsense 26.7.x. This repository is not an official OPNsense plugin and does not currently produce a signed or installable OPNsense package. Review the compatibility and installation notes before deploying it on a firewall.
+<img width="1828" height="667" alt="image" src="https://github.com/user-attachments/assets/a8ea57db-bc08-4a33-8f37-95b5a8a1c4f7" />
+<img width="1511" height="848" alt="image" src="https://github.com/user-attachments/assets/4f84a6c1-92ed-446a-a33b-7f38b72a6cb7" />
+
 
 ## What it does
 
