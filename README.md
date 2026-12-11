@@ -1,4 +1,5 @@
 ***warning lot of this is AI generaged. Use after your own review****
+If you like this feed consider the non-free versions that whoisds has at (https://www.whoisds.com/pricing) which won't be restricted to the 70k daily limit lists. - Not associated with whoisds*
 
 # OPNsense WhoisDS NRD
 
